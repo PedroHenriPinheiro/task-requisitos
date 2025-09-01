@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Minhas Tarefas</h1>
+        
+        <div class="add-task-section">
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="Digite sua tarefa aqui..." 
+                    maxlength="200"
+                >
+                <button id="addBtn">➕ Adicionar</button>
+            </div>
+        </div>
+
+        <div class="task-counter">
+            <span id="activeCount">0</span> ativas | <span id="completedCount">0</span> concluídas | <span id="deletedCount">0</span> na lixeira
+        </div>
+
+        <div class="tasks-container">
+            <div class="section-title">🎯 Tarefas Ativas</div>
+            <div id="activeTasks"></div>
+            
+            <div class="section-title">✅ Tarefas Concluídas</div>
+            <div id="completedTasks"></div>
+            
+            <div class="trash-section">
+                <div class="section-title">🗑️ Lixeira</div>
+                <div id="deletedTasks"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
